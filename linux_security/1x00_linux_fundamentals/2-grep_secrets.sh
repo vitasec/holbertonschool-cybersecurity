@@ -1,2 +1,3 @@
 #!/bin/bash
-grep -rl "password =" "$1" 2>/dev/null
+# search recursively for hardcoded passwords
+grep -Rl "password =" "$1" 2>/dev/null || true
